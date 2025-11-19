@@ -1,0 +1,4 @@
+CREATE TABLE health_urls (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    url VARCHAR(500) NOT NULL
+);
